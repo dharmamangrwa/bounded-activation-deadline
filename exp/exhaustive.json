@@ -1,0 +1,8 @@
+{
+ "cases": 328020,
+ "histories": 32802,
+ "bound_attained": 328020,
+ "violations": 0,
+ "later_activation_violates": 164010,
+ "later_cases": 164010
+}
