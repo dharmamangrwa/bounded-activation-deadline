@@ -36,3 +36,6 @@ Run from `exp/`. Start with `reproduce.py`, which writes the `preds.pkl` used by
 | `energy.py` | Table VIII |
 | `extra_rooms.py` | Table IX |
 | `exhaustive.py` | Section II-D, all 328,020 cases; needs no data |
+
+## License
+The code is released under the [MIT License](LICENSE). The datasets keep their own licenses, listed above.
