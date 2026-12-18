@@ -32,7 +32,8 @@ Run from `exp/`. Start with `reproduce.py`, which writes the `preds.pkl` used by
 | `fig1_et.py --et` | Fig. 1 and the Extra Trees rows of Table IV |
 | `transient.py` | Table V |
 | `transient2.py` | Table VI |
-| `timing.py` | Table VII and Fig. 2 |
+| `timing.py` | Table VII (no actuator latency) and Fig. 2 |
+| `actuator.py` | Table VII, rows with actuator latency |
 | `energy.py` | Table VIII |
 | `extra_rooms.py` | Table IX |
 | `exhaustive.py` | Section II-D, all 328,020 cases; needs no data |
